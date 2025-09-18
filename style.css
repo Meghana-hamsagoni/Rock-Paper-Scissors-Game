@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .game {
+            background: whitesmoke;
+            border-radius: 1rem;
+            padding: 1rem;
+            margin: 1rem;
+            text-align: center;
+            box-shadow: 0 0.8rem 2rem rgba(0,0,0,0.2);
+            max-width: 40%;
+            width: 100%;
+        }
+
+        h1 {
+            color: #333;
+            margin: 1em;
+            padding: 1rem;
+            background-color:#081b31;
+            color: #fff;
+            height:3rem;
+            
+        }
+
+        .choices {
+            display: flex;
+            justify-content:center;
+            align-items: center;
+            gap:2rem;
+            margin: 3em 0;
+            
+        }
+
+        .choice {
+            width: 25%;
+            height: 100%;
+            border: none;
+            font-size: 3rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            cursor: pointer;
+            object-fit: cover;
+            transition: transform 0.2s;
+            box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);
+        }
+        img{
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        .choice:hover {
+            transform: scale(1.1);
+        }
+
+        .result {
+            font-size: 2rem;
+            margin: 2em 0;
+            height: 1em;
+        }
+
+        .score {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f8f9fa;
+            font-size: rem;
+            padding: 1rem;
+            border-radius: 1em;
+            margin: 1rem ;
+        }
+
+        #playerScore, #computerScore{
+            font-size: 2rem;
+
+
+        }
+        p{
+            font-size: 1.5rem;
+
+        }
+        #reset{
+            background-color: #081b31;
+            color: white;
+            margin: 0.5rem;
+            padding: 0.8rem;
+
+
+        }
+    
